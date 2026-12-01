@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T16:40:14.359Z",
+ "updated": "2026-12-01T23:34:49.987Z",
  "articles": [
   {
    "slug": "2026-10-01-angel-reese-wins-wnba-defensive-player-of-the-year-award",
@@ -335,43 +335,115 @@
  ],
  "wire": [
   {
-   "title": "USWNT to host Canada, Japan, South Korea in rebranded HerLENS Cup",
-   "url": "https://www.espn.com/soccer/story/_/id/50645164/uswnt-host-canada-japan-south-korea-rebranded-herlens-cup",
-   "source": "ESPN",
-   "date": "2026-11-30T16:21:13.000Z",
+   "title": "Women’s Baseball League and CEO Accused of Fraud in Investor Lawsuit",
+   "url": "https://frontofficesports.com/article/womens-baseball-league-accused-fraud-cover-up-investor-lawsuit/",
+   "source": "Front Office Sports",
+   "date": "2026-12-01T23:04:20.000Z",
+   "sport": "Football",
+   "topic": "Investment"
+  },
+  {
+   "title": "Norway comeback sinks Wales in World Cup play-off",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c51k9p48l1zko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "date": "2026-12-01T21:39:47.000Z",
    "sport": "Other",
    "topic": "Competition"
   },
   {
-   "title": "LSU hires legal counsel, expresses desire to remain in SEC in letter to conference leaders",
-   "url": "https://www.espn.com/college-football/story/_/id/50645259/lsu-hires-legal-counsel-defend-sec-membership",
-   "source": "espnW",
-   "date": "2026-11-30T16:16:25.000Z",
+   "title": "Have England made most of lengthy World Cup qualification?",
+   "url": "https://www.bbc.co.uk/sport/football/articles/ckyvdgp70qllo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "date": "2026-12-01T21:38:17.000Z",
    "sport": "Other",
    "topic": "Competition"
   },
   {
-   "title": "South Africa vs. Ecuador - Jane returns to captain Banyana in World Cup qualifier",
-   "url": "https://www.espn.com/espn/story/_/id/50644286/south-africa-ecuador-how-watch-banyana-women-world-cup",
-   "source": "espnW",
-   "date": "2026-11-30T13:14:24.000Z",
+   "title": "Republic of Ireland's first-leg display 'deserves credit' - Ward",
+   "url": "https://www.bbc.co.uk/sport/articles/cwvg2k15nve0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "date": "2026-12-01T21:24:15.000Z",
    "sport": "Other",
-   "topic": "Governance"
+   "topic": "Competition"
   },
   {
-   "title": "Ex-Georgia Tech hoops coach takes Title IX employment case to Supreme Court",
-   "url": "https://www.espn.com/womens-college-basketball/story/_/id/50643910/ex-georgia-tech-coach-takes-title-ix-case-supreme-court",
-   "source": "espnW",
-   "date": "2026-11-30T12:52:33.000Z",
+   "title": "WNBA rumors: Latest news on Liberty, Sparks coaching searches, plus Fever GM and league commissioner",
+   "url": "https://www.cbssports.com/wnba/news/wnba-rumors-liberty-sparks-fever-stephanie-white-commissioner/",
+   "source": "CBS Sports",
+   "date": "2026-12-01T19:32:24.000Z",
    "sport": "Basketball",
    "topic": "Competition"
   },
   {
-   "title": "Women's Champions League permutations: Who has qualified ahead of final round?",
-   "url": "https://www.espn.com/soccer/story/_/id/50540247/womens-champions-league-permutations-qualified",
-   "source": "espnW",
-   "date": "2026-11-30T12:13:30.000Z",
+   "title": "Northern Ireland beat Greece in friendly",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cm04wvn0n41po?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "date": "2026-12-01T18:56:56.000Z",
+   "sport": "Other",
+   "topic": "Competition"
+  },
+  {
+   "title": "What next for Arsenal after Slegers' departure?",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cxvg27glmqmdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "date": "2026-12-01T10:30:36.000Z",
    "sport": "Football",
+   "topic": "Competition"
+  },
+  {
+   "title": "Play or play-off? Conflicting priorities in Ward household",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqwy01wg5gkjo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "date": "2026-12-01T08:59:01.000Z",
+   "sport": "Other",
+   "topic": "Competition"
+  },
+  {
+   "title": "'I have team-mates whose families are on the front line'",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cq772z67r5kxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "date": "2026-12-01T07:20:44.000Z",
+   "sport": "Other",
+   "topic": "Players"
+  },
+  {
+   "title": "Premiership Women's Rugby plans league expansion",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cq4gnkw4wj9jo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "date": "2026-12-01T06:30:55.000Z",
+   "sport": "Rugby",
+   "topic": "Investment"
+  },
+  {
+   "title": "'We're dream builders': Inside Upshot's mission to expand opportunities in women's basketball",
+   "url": "https://www.cbssports.com/wnba/news/upshot-womens-basketball-league-wnba/",
+   "source": "CBS Sports",
+   "date": "2026-11-30T20:54:09.000Z",
+   "sport": "Basketball",
+   "topic": "Competition"
+  },
+  {
+   "title": "Scotland and Wales eye upsets & what next for Arsenal after Slegers exit?",
+   "url": "https://www.bbc.co.uk/sounds/play/p0pqplqd?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "date": "2026-11-30T19:14:00.000Z",
+   "sport": "Other",
+   "topic": "Competition"
+  },
+  {
+   "title": "How to follow Women's World Cup play-off qualifiers on BBC",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm702rn9n4l4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "date": "2026-11-30T17:54:33.000Z",
+   "sport": "Other",
+   "topic": "Competition"
+  },
+  {
+   "title": "Returning Grainger aims to prolong Wales' World Cup wait",
+   "url": "https://www.bbc.co.uk/sport/football/articles/ckx28p5x9555o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "date": "2026-11-30T16:42:14.000Z",
+   "sport": "Other",
    "topic": "Competition"
   },
   {
@@ -383,34 +455,10 @@
    "topic": "Competition"
   },
   {
-   "title": "Who can fill the Rasheedat Ajibade-shaped gap for Nigeria against Algeria?",
-   "url": "https://www.espn.com/espn/story/_/id/50643156/oshoala-payne-rajibade-nigeria-algeria-super-falcons",
-   "source": "espnW",
-   "date": "2026-11-30T09:48:02.000Z",
-   "sport": "Other",
-   "topic": "Competition"
-  },
-  {
-   "title": "Oshoala returns for Nigeria, no space for Monday",
-   "url": "https://www.espn.com/espn/story/_/id/50643092/asisat-oshoala-nigeria-gift-monday-nicole-payne-algeria",
-   "source": "espnW",
-   "date": "2026-11-30T09:35:48.000Z",
-   "sport": "Other",
-   "topic": "Business"
-  },
-  {
    "title": "Barbarians player who sexually assaulted three women deported",
    "url": "https://www.bbc.co.uk/news/articles/cjn50ed1e6k3o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
    "date": "2026-11-30T06:01:04.000Z",
-   "sport": "Other",
-   "topic": "Competition"
-  },
-  {
-   "title": "Underdogs Wales aim to take down 'top dogs' Norway",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c3y0xq4050z5o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "date": "2026-11-30T05:19:59.000Z",
    "sport": "Other",
    "topic": "Competition"
   },
@@ -423,46 +471,6 @@
    "topic": "Competition"
   },
   {
-   "title": "Women's Feast Week guide: Results, analysis from all the biggest games",
-   "url": "https://www.espn.com/womens-college-basketball/story/_/id/50513465/2026-womens-feast-week-thanksgiving-tournament-schedule",
-   "source": "espnW",
-   "date": "2026-11-30T03:00:42.000Z",
-   "sport": "Other",
-   "topic": "Competition"
-  },
-  {
-   "title": "Nebraska, Kentucky, Pittsburgh, Louisville given No. 1 seeds in NCAA volleyball tourney",
-   "url": "https://www.espn.com/college-sports/story/_/id/50640507/nebraska-secures-top-seed-ncaa-volleyball-tournament",
-   "source": "espnW",
-   "date": "2026-11-30T02:28:24.000Z",
-   "sport": "Other",
-   "topic": "Competition"
-  },
-  {
-   "title": "Shiffrin third in her first slalom of season; Rast wins in Killington",
-   "url": "https://www.espn.com/olympics/skiing/story/_/id/50636483/mikaela-shiffrin-first-slalom-season-rast-killington",
-   "source": "espnW",
-   "date": "2026-11-29T20:38:22.000Z",
-   "sport": "Other",
-   "topic": "Competition"
-  },
-  {
-   "title": "Sources: Cash-strapped USL Super League may drop down to 2nd division",
-   "url": "https://www.espn.com/soccer/story/_/id/50627325/usl-super-league-drop-2nd-division-amid-financial-woes",
-   "source": "espnW",
-   "date": "2026-11-29T19:07:09.000Z",
-   "sport": "Football",
-   "topic": "Competition"
-  },
-  {
-   "title": "England call up Wubben-Moy for World Cup play-off",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cwe9krv444mjo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "date": "2026-11-29T13:02:40.000Z",
-   "sport": "Other",
-   "topic": "Competition"
-  },
-  {
    "title": "Stopping Pajor key to Republic of Ireland World Cup hopes",
    "url": "https://www.bbc.co.uk/sport/football/articles/cmvg2dx3qxzyo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
@@ -471,84 +479,12 @@
    "topic": "Players"
   },
   {
-   "title": "Will Wilkinson's story lead to a sixth World Cup?",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cqx2wr4mx1v2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "date": "2026-11-29T04:32:31.000Z",
-   "sport": "Other",
-   "topic": "Competition"
-  },
-  {
-   "title": "Canada, Mexico clinch Women's World Cup berths, qualify for Olympics",
-   "url": "https://www.espn.com/soccer/story/_/id/50627958/canada-mexico-clinch-women-world-cup-olympic-berths",
-   "source": "espnW",
-   "date": "2026-11-29T01:45:29.000Z",
-   "sport": "Other",
-   "topic": "Competition"
-  },
-  {
-   "title": "Gloucester-Hartpury bounce back for first PWR win",
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw987dn72d81o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "date": "2026-11-28T23:24:51.000Z",
-   "sport": "Rugby",
-   "topic": "Competition"
-  },
-  {
-   "title": "WNBA mock draft: Toronto wins lottery, projected to pick JuJu Watkins at No. 1",
-   "url": "https://www.espn.com/wnba/story/_/id/50491141/wnba-mock-draft-2027-draft-lottery-toronto-projections",
-   "source": "ESPN",
-   "date": "2026-11-28T13:20:32.000Z",
-   "sport": "Basketball",
-   "topic": "Competition"
-  },
-  {
    "title": "USWNT Locks Up Spot at 2027 Women’s World Cup in Brazil",
    "url": "https://frontofficesports.com/article/uswnt-locks-up-spot-at-2027-womens-world-cup-in-brazil/",
    "source": "Front Office Sports",
    "date": "2026-11-28T03:35:11.000Z",
    "sport": "Other",
    "topic": "Competition"
-  },
-  {
-   "title": "Head coach Slegers leaves Arsenal 18 months after Champions League win",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmy49d5kpw78o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "date": "2026-11-27T16:14:34.000Z",
-   "sport": "Football",
-   "topic": "Competition"
-  },
-  {
-   "title": "No. 1 Seed Vanderbilt Women’s Soccer Coach: ‘Not a Fan of Where We Are in College Sports’",
-   "url": "https://frontofficesports.com/article/no-1-seed-vanderbilt-womens-soccer-coach-not-fan-where-we-are-college-sports/",
-   "source": "Front Office Sports",
-   "date": "2026-11-27T15:00:00.000Z",
-   "sport": "Football",
-   "topic": "Competition"
-  },
-  {
-   "title": "Ipswich Women sign Ademiluyi for record fee",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c3x29q4nwe1ko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "date": "2026-11-27T12:10:39.000Z",
-   "sport": "Other",
-   "topic": "Players"
-  },
-  {
-   "title": "How the WNBA’s First Union Chief Sees Its Billion-Dollar Growth",
-   "url": "https://frontofficesports.com/article/coquese-washington-wnba-college-union/",
-   "source": "Front Office Sports",
-   "date": "2026-11-27T11:00:00.000Z",
-   "sport": "Basketball",
-   "topic": "Governance"
-  },
-  {
-   "title": "Germany's Freigang given 16-month ban over drugs test issues",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cqlym4rd3y52o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "date": "2026-11-26T17:12:45.000Z",
-   "sport": "Football",
-   "topic": "Governance"
   }
  ]
 }
