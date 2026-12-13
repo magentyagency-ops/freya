@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:29:28.455Z",
+ "updated": "2026-12-13T19:46:35.687Z",
  "articles": [
   {
    "slug": "2026-10-01-angel-reese-wins-wnba-defensive-player-of-the-year-award",
@@ -335,27 +335,35 @@
  ],
  "wire": [
   {
-   "title": "✍️2027 Women's World Cup match schedule",
-   "url": "https://www.espn.com/soccer/story/_/id/50752317/2027-fifa-women-world-cup-fixtures-schedule-match",
-   "source": "ESPN",
-   "date": "2026-12-12T20:10:02.000Z",
+   "title": "Chawinga voted BBC Women's Footballer of the Year",
+   "url": "https://www.bbc.co.uk/sport/articles/cqvg20mv2l7vo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "date": "2026-12-13T18:35:22.000Z",
    "sport": "Football",
    "topic": "Competition"
   },
   {
-   "title": "The four WNBA players who will shape free agency",
-   "url": "https://www.espn.com/wnba/story/_/id/50647195/wnba-free-agency-2027-collier-plum-mitchell-young",
-   "source": "ESPN",
-   "date": "2026-12-12T18:30:41.000Z",
-   "sport": "Basketball",
+   "title": "Le Tissier scores at both ends as Man Utd held by Brighton",
+   "url": "https://www.bbc.co.uk/sport/football/videos/ckd6180qp3lwo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "date": "2026-12-13T18:04:34.000Z",
+   "sport": "Football",
+   "topic": "Players"
+  },
+  {
+   "title": "Palace hold defending champions Man City in entertaining draw",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cwnv4l3d146ro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "date": "2026-12-13T18:03:08.000Z",
+   "sport": "Football",
    "topic": "Competition"
   },
   {
-   "title": "Silver targets early 2027 to name Engelbert's successor as WNBA commissioner",
-   "url": "https://www.espn.com/wnba/story/_/id/50756736/adam-silver-eyes-early-2027-name-new-wnba-commissioner",
-   "source": "ESPN",
-   "date": "2026-12-12T17:27:41.000Z",
-   "sport": "Basketball",
+   "title": "Have Hayes' once-intimidating USA lost their aura?",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cq4gn396924zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "date": "2026-12-13T08:42:42.000Z",
+   "sport": "Football",
    "topic": "Competition"
   },
   {
@@ -363,14 +371,6 @@
    "url": "https://www.bbc.co.uk/sport/football/articles/c6wy0rp0levvo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
    "date": "2026-12-12T16:36:17.000Z",
-   "sport": "Football",
-   "topic": "Competition"
-  },
-  {
-   "title": "Chelsea show London City who's boss in WSL as Earps watches from bench",
-   "url": "https://www.espn.com/soccer/story/_/id/50760015/chelsea-london-city-wsl-mary-earps",
-   "source": "ESPN",
-   "date": "2026-12-12T16:23:48.000Z",
    "sport": "Football",
    "topic": "Competition"
   },
@@ -399,22 +399,6 @@
    "topic": "Competition"
   },
   {
-   "title": "USWNT gets Women's World Cup 'Group of Destiny,' but it can't take it lightly",
-   "url": "https://www.espn.com/soccer/story/_/id/50758980/uswnt-women-world-cup-draw-group-usa-sweden",
-   "source": "espnW",
-   "date": "2026-12-12T13:49:03.000Z",
-   "sport": "Other",
-   "topic": "Competition"
-  },
-  {
-   "title": "One thing to know about the 29 qualified World Cup teams' tactics",
-   "url": "https://www.espn.com/soccer/story/_/id/50712807/2027-women-world-cup-qualified-teams-analysis",
-   "source": "ESPN",
-   "date": "2026-12-12T13:25:07.000Z",
-   "sport": "Football",
-   "topic": "Competition"
-  },
-  {
    "title": "Tottenham boost European hopes with narrow win over Charlton",
    "url": "https://www.bbc.co.uk/sport/football/videos/cmwy8j40x5ljo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
@@ -431,14 +415,6 @@
    "topic": "Competition"
   },
   {
-   "title": "U.S. with 'score to settle' as Sweden awaits again at Women's World Cup",
-   "url": "https://www.espn.com/soccer/story/_/id/50754295/womens-world-cup-draw-2027-usa-sweden-group-emma-hayes",
-   "source": "espnW",
-   "date": "2026-12-12T03:43:20.000Z",
-   "sport": "Other",
-   "topic": "Competition"
-  },
-  {
    "title": "Adam Silver: No Replacement Yet for WNBA’s Engelbert",
    "url": "https://frontofficesports.com/article/adam-silver-no-replacement-wnba-engelbert/",
    "source": "Front Office Sports",
@@ -447,59 +423,11 @@
    "topic": "Competition"
   },
   {
-   "title": "Mollin earns shoutout from Vonn after breakthrough World Cup downhill podium",
-   "url": "https://www.espn.com/olympics/skiing/story/_/id/50755603/lindsey-vonn-lauds-allison-mollin-first-world-cup-podium",
-   "source": "espnW",
-   "date": "2026-12-11T23:31:10.000Z",
-   "sport": "Other",
-   "topic": "Competition"
-  },
-  {
    "title": "BBC Women's Football Weekly",
    "url": "https://www.bbc.co.uk/sounds/play/p0pstq9r?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
    "date": "2026-12-11T22:08:00.000Z",
    "sport": "Football",
-   "topic": "Competition"
-  },
-  {
-   "title": "Childhood friends Koivun, Romero tie for Grant Thornton lead",
-   "url": "https://www.espn.com/golf/story/_/id/50754917/jackson-koivun-kiara-romero-team-share-grant-thornton-lead",
-   "source": "espnW",
-   "date": "2026-12-11T22:07:24.000Z",
-   "sport": "Other",
-   "topic": "Competition"
-  },
-  {
-   "title": "USWNT to face familiar foe Sweden at Women's World Cup after tough draw",
-   "url": "https://www.espn.com/soccer/story/_/id/50752386/2027-womens-world-cup-draw-usa-sweden-brazil-group-stage",
-   "source": "espnW",
-   "date": "2026-12-11T22:00:51.000Z",
-   "sport": "Other",
-   "topic": "Competition"
-  },
-  {
-   "title": "2027 Women's World Cup predictions: Breaking down every group, must-see games",
-   "url": "https://www.espn.com/soccer/story/_/id/50733088/2027-womens-world-cup-draw-group-predictions-analysis",
-   "source": "espnW",
-   "date": "2026-12-11T21:18:56.000Z",
-   "sport": "Other",
-   "topic": "Competition"
-  },
-  {
-   "title": "Ward: Ireland can compete with 'world-class' USWNT in 2027 WWC",
-   "url": "https://www.espn.com/soccer/story/_/id/50752962/women-world-cup-draw-ireland-uswnt",
-   "source": "espnW",
-   "date": "2026-12-11T19:55:45.000Z",
-   "sport": "Other",
-   "topic": "Competition"
-  },
-  {
-   "title": "South Africa handed favourable WWC group (if they qualify)",
-   "url": "https://www.espn.com/espn/story/_/id/50752573/south-africa-handed-favourable-group-qualify-cameroon-face-france",
-   "source": "espnW",
-   "date": "2026-12-11T19:44:11.000Z",
-   "sport": "Other",
    "topic": "Competition"
   },
   {
@@ -535,22 +463,6 @@
    "topic": "Competition"
   },
   {
-   "title": "Why James Wade is a good fit as the New York Liberty's next coach",
-   "url": "https://www.espn.com/wnba/story/_/id/50745054/new-york-liberty-hire-james-wade-coach",
-   "source": "ESPN",
-   "date": "2026-12-10T22:39:51.000Z",
-   "sport": "Other",
-   "topic": "Competition"
-  },
-  {
-   "title": "Liberty hire former Sky coach, GM Wade as new head coach",
-   "url": "https://www.espn.com/wnba/story/_/id/50744396/sources-liberty-hiring-ex-sky-coach-james-wade-new-coach",
-   "source": "ESPN",
-   "date": "2026-12-10T21:57:13.000Z",
-   "sport": "Other",
-   "topic": "Competition"
-  },
-  {
    "title": "Where Fever coach Stephanie White stands with Indiana after new GM hired",
    "url": "https://www.cbssports.com/wnba/news/fever-stephanie-white-becky-bonner/",
    "source": "CBS Sports",
@@ -581,70 +493,6 @@
    "date": "2026-12-09T20:34:27.000Z",
    "sport": "Basketball",
    "topic": "Business"
-  },
-  {
-   "title": "'Built for her' - Brighton unveil updated women's stadium plans",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cwz0k2442pdro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "date": "2026-12-09T17:10:14.000Z",
-   "sport": "Tennis",
-   "topic": "Competition"
-  },
-  {
-   "title": "One in five women unpaid at recent international tournaments",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmkgdp49n9k4o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "date": "2026-12-09T17:01:50.000Z",
-   "sport": "Football",
-   "topic": "Business"
-  },
-  {
-   "title": "Alessia Russo receives MBE alongside Lionesses",
-   "url": "https://www.bbc.co.uk/news/articles/c60742y4ye4ro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "date": "2026-12-09T16:02:04.000Z",
-   "sport": "Football",
-   "topic": "Competition"
-  },
-  {
-   "title": "Celtics, Spurs advance to NBA Cup final; Michigan finds new focus for coaching search",
-   "url": "https://www.cbssports.com/nba/news/celtics-spurs-advance-to-nba-cup-final-michigan-finds-new-focus-for-coaching-search/",
-   "source": "CBS Sports",
-   "date": "2026-12-09T14:07:02.000Z",
-   "sport": "Other",
-   "topic": "Competition"
-  },
-  {
-   "title": "Wilkinson's assistant coach leaves Wales role",
-   "url": "https://www.bbc.co.uk/sport/football/articles/ck62p662dz2lo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "date": "2026-12-09T13:00:49.000Z",
-   "sport": "Other",
-   "topic": "Competition"
-  },
-  {
-   "title": "What are the first priorities for new Fever GM Becky Bonner?",
-   "url": "https://www.espn.com/wnba/story/_/id/50724642/wnba-indiana-fever-gm-becky-bonner",
-   "source": "ESPN",
-   "date": "2026-12-09T00:23:21.000Z",
-   "sport": "Other",
-   "topic": "Competition"
-  },
-  {
-   "title": "Fever hiring Magic executive Becky Bonner to be new GM",
-   "url": "https://www.espn.com/wnba/story/_/id/50724174/fever-hiring-magic-executive-becky-bonner-gm-sources-say",
-   "source": "ESPN",
-   "date": "2026-12-09T00:20:20.000Z",
-   "sport": "Other",
-   "topic": "Competition"
-  },
-  {
-   "title": "Fever hire Orlando Magic executive as new GM: Becky Bonner takes over team with huge questions",
-   "url": "https://www.cbssports.com/wnba/news/indiana-fever-gm-hire-becky-bonner/",
-   "source": "CBS Sports",
-   "date": "2026-12-08T21:02:26.000Z",
-   "sport": "Other",
-   "topic": "Competition"
   }
  ]
 }
