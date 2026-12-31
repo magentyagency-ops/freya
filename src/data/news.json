@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:37:31.961Z",
+ "updated": "2026-12-31T12:55:21.846Z",
  "articles": [
   {
    "slug": "2026-10-01-angel-reese-wins-wnba-defensive-player-of-the-year-award",
@@ -335,10 +335,114 @@
  ],
  "wire": [
   {
+   "title": "Women’s Baseball League Accused of Making ‘Threats’ to Investor",
+   "url": "https://frontofficesports.com/article/wpbl-lawsuit-threats-investor-rhonda-eiffe-keith-stein-ankeiste/",
+   "source": "Front Office Sports",
+   "date": "2026-12-31T12:00:00.000Z",
+   "sport": "Football",
+   "topic": "Investment"
+  },
+  {
+   "title": "Who makes our pundits' Lions women XV?",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cwrkknyz7ypxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "date": "2026-12-31T11:55:47.000Z",
+   "sport": "Other",
+   "topic": "Competition"
+  },
+  {
+   "title": "Chawinga to Vozinha - The 12 players who defined African football in 2026",
+   "url": "https://www.espn.com/espn/story/_/id/50865171/chawinga-vozinha-12-players-defined-african-football-2026",
+   "source": "espnW",
+   "date": "2026-12-31T09:35:56.000Z",
+   "sport": "Football",
+   "topic": "Competition"
+  },
+  {
+   "title": "2027 five-star fits: How USC got its fourth No. 1 in five years",
+   "url": "https://www.espn.com/womens-college-basketball/story/_/id/48827253/womens-college-basketball-five-star-commits-sc-next-class-2027-fit-new-school",
+   "source": "espnW",
+   "date": "2026-12-31T05:19:48.000Z",
+   "sport": "Other",
+   "topic": "Competition"
+  },
+  {
+   "title": "USC reels in another No. 1 women's recruit as Smith opts to stay close to home",
+   "url": "https://www.espn.com/womens-college-basketball/story/_/id/50926352/kaleena-smith-commits-usc-women-basketball-team",
+   "source": "espnW",
+   "date": "2026-12-31T05:08:32.000Z",
+   "sport": "Basketball",
+   "topic": "Competition"
+  },
+  {
+   "title": "USC enters the top-25 recruiting class rankings for 2027",
+   "url": "https://www.espn.com/womens-college-basketball/story/_/id/50239191/2027-womens-basketball-recruiting-class-rankings",
+   "source": "espnW",
+   "date": "2026-12-31T03:55:38.000Z",
+   "sport": "Other",
+   "topic": "Competition"
+  },
+  {
+   "title": "Olympic snowboarding champ Sadowski-Synnott to miss season with knee injury",
+   "url": "https://www.espn.com/olympics/story/_/id/50925129/zoi-sadowski-synnott-miss-snowboarding-season-knee-injury",
+   "source": "espnW",
+   "date": "2026-12-31T01:44:23.000Z",
+   "sport": "Other",
+   "topic": "Governance"
+  },
+  {
+   "title": "Ranked: All 35 national teams that can win the 2027 Women's World Cup",
+   "url": "https://www.espn.com/soccer/story/_/id/50870360/2027-world-cup-teams-ranked-35-womens-national-teams-win",
+   "source": "ESPN",
+   "date": "2026-12-30T13:03:13.000Z",
+   "sport": "Other",
+   "topic": "Competition"
+  },
+  {
    "title": "2026 Sports Team Values: WNBA, NWSL Are Biggest Gainers",
    "url": "https://www.sportico.com/business/sports/2026/sports-team-values-wnba-nwsl-1234961804/",
    "source": "Sportico",
    "date": "2026-12-30T12:00:00.000Z",
+   "sport": "Basketball",
+   "topic": "Competition"
+  },
+  {
+   "title": "Shiffrin notches record-extending 111th World Cup victory in Austria",
+   "url": "https://www.espn.com/olympics/skiing/story/_/id/50909526/mikaela-shiffrin-claims-111th-world-cup-victory-austria",
+   "source": "espnW",
+   "date": "2026-12-30T11:24:47.000Z",
+   "sport": "Other",
+   "topic": "Competition"
+  },
+  {
+   "title": "Sources: Kansas City trades championship run hero Haley Hopkins to Orlando",
+   "url": "https://www.espn.com/soccer/story/_/id/50915660/kansas-city-trades-championship-run-hero-haley-hopkins-orlando",
+   "source": "espnW",
+   "date": "2026-12-30T02:22:43.000Z",
+   "sport": "Football",
+   "topic": "Competition"
+  },
+  {
+   "title": "Trump to sign Protect College Sports Act into law on Monday",
+   "url": "https://www.espn.com/college-sports/story/_/id/50912697/protect-college-sports-act-signed-law-monday",
+   "source": "espnW",
+   "date": "2026-12-29T21:12:59.000Z",
+   "sport": "Other",
+   "topic": "Players"
+  },
+  {
+   "title": "Seattle signs USWNT's Cooper in record transfer between NWSL clubs",
+   "url": "https://www.espn.com/soccer/story/_/id/50911258/seattle-reign-michelle-cooper-transfer-record-usa-kansas-city",
+   "source": "espnW",
+   "date": "2026-12-29T18:29:31.000Z",
+   "sport": "Football",
+   "topic": "Players"
+  },
+  {
+   "title": "WNBA's Chiney Ogwumike opens Nigeria's first girls' basketball court",
+   "url": "https://www.espn.com/espn/story/_/id/50907322/wnba-legend-chiney-ogwumike-helps-open-nigeria-first-girls-basketball-facility",
+   "source": "ESPN",
+   "date": "2026-12-29T06:57:36.000Z",
    "sport": "Basketball",
    "topic": "Competition"
   },
@@ -348,14 +452,6 @@
    "source": "Front Office Sports",
    "date": "2026-12-28T23:09:46.000Z",
    "sport": "Basketball",
-   "topic": "Competition"
-  },
-  {
-   "title": "Five WSL players we should all know about for 2027",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "date": "2026-12-27T08:35:14.000Z",
-   "sport": "Football",
    "topic": "Competition"
   }
  ]
